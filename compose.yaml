@@ -1,0 +1,30 @@
+services:
+  app:
+    image: public.ecr.aws/docker/library/golang:alpine
+    working_dir: /app
+    volumes:
+      - .:/app
+    ports:
+      - "8080:8080"
+    environment:
+      PORT: "8080"
+      DATABASE_URL: "postgresql://postgres:mysecretpassword@db:5432/app_db?sslmode=disable"
+    command: sh -c "go run . serve"
+      - gomod:/go/pkg/mod
+    depends_on:
+      - db
+
+  db:
+    image: postgres:alpine
+    restart: always
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: mysecretpassword
+      POSTGRES_DB: app_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - gomod:/var/lib/postgresql    
+
+volumes:
+  gomod:

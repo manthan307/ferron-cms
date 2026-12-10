@@ -1,0 +1,49 @@
+{"time":"2026-11-19T18:08:25.1785769+05:30","level":"INFO","msg":"Server listing on :8000"}
+{"time":"2026-11-19T18:09:49.269023+05:30","level":"INFO","msg":"Server listing on :8000"}
+{"time":"2026-12-02T22:42:44.0987004+05:30","level":"INFO","msg":"Server listing on :8000"}
+{"time":"2026-12-02T22:47:02.8786212+05:30","level":"INFO","msg":"Server listing on :8000"}
+{"time":"2026-12-02T22:48:20.5323149+05:30","level":"INFO","msg":"Server listing on :8000"}
+{"time":"2026-12-08T14:17:46.052852291Z","level":"INFO","msg":"Server listing on :8080"}
+{"time":"2026-12-08T14:48:42.396325428Z","level":"INFO","msg":"Server listing on :8080"}
+{"time":"2026-12-08T14:49:46.096335148Z","level":"INFO","msg":"Server listing on :8080"}
+{"time":"2026-12-08T14:53:35.175759232Z","level":"INFO","msg":"Server listing on :8080"}
+{"time":"2026-12-08T14:53:51.812742895Z","level":"INFO","msg":"Server listing on :8080"}
+{"time":"2026-12-08T15:09:49.688449958Z","level":"ERROR","msg":"Unable to ping database: failed to connect to `user=username database=database`: hostname resolving error: lookup cloud-host on 127.0.0.11:53: no such host"}
+{"time":"2026-12-08T15:10:08.569915469Z","level":"ERROR","msg":"Unable to ping database: failed to connect to `user=username database=database`: hostname resolving error: lookup cloud-host on 127.0.0.11:53: no such host"}
+{"time":"2026-12-08T15:10:53.222276943Z","level":"ERROR","msg":"Unable to ping database: failed to connect to `user=postgres database=app_db`: hostname resolving error: lookup db.ferron-cms.solon.local on 127.0.0.11:53: no such host"}
+{"time":"2026-12-08T15:10:56.76187794Z","level":"ERROR","msg":"Unable to ping database: failed to connect to `user=postgres database=app_db`: hostname resolving error: lookup db.ferron-cms.solon.local on 127.0.0.11:53: no such host"}
+{"time":"2026-12-08T15:11:09.110532678Z","level":"ERROR","msg":"Unable to ping database: failed to connect to `user=postgres database=app_db`: hostname resolving error: lookup db.ferron-cms.solon.local on 127.0.0.11:53: no such host"}
+{"time":"2026-12-08T15:11:15.822250923Z","level":"ERROR","msg":"Unable to ping database: failed to connect to `user=postgres database=app_db`: hostname resolving error: lookup db.ferron-cms.solon.local on 127.0.0.11:53: no such host"}
+{"time":"2026-12-08T15:11:27.616632893Z","level":"ERROR","msg":"Unable to ping database: failed to connect to `user=postgres database=app_db`: hostname resolving error: lookup db.ferron-cms.solon.local on 127.0.0.11:53: no such host"}
+{"time":"2026-12-08T15:11:35.343355462Z","level":"ERROR","msg":"Unable to ping database: failed to connect to `user=postgres database=app_db`: hostname resolving error: lookup db.ferron-cms.solon.local on 127.0.0.11:53: no such host"}
+{"time":"2026-12-08T15:12:02.893715699Z","level":"ERROR","msg":"Unable to ping database: failed to connect to `user=postgres database=app_db`: hostname resolving error: lookup db.ferron-cms.solon.local on 127.0.0.11:53: no such host"}
+{"time":"2026-12-08T15:13:00.259471581Z","level":"ERROR","msg":"Unable to ping database: failed to connect to `user=postgres database=app_db`: hostname resolving error: lookup db.ferron-cms.solon.local on 127.0.0.11:53: no such host"}
+{"time":"2026-12-08T15:13:00.261878864Z","level":"INFO","msg":"Connected to database...."}
+{"time":"2026-12-08T15:13:00.262570661Z","level":"INFO","msg":"Server listing on :8080"}
+{"time":"2026-12-08T15:13:02.099847165Z","level":"ERROR","msg":"Unable to ping database: failed to connect to `user=postgres database=app_db`: hostname resolving error: lookup db.ferron-cms.solon.local on 127.0.0.11:53: no such host"}
+{"time":"2026-12-08T15:13:02.101472758Z","level":"INFO","msg":"Connected to database...."}
+{"time":"2026-12-08T15:13:02.102091134Z","level":"INFO","msg":"Server listing on :8080"}
+{"time":"2026-12-08T15:14:25.246818645Z","level":"ERROR","msg":"Unable to ping database: failed to connect to `user=postgres database=app_db`: hostname resolving error: lookup db.ferron-cms.solon.local on 127.0.0.11:53: no such host"}
+{"time":"2026-12-08T15:14:25.248721305Z","level":"INFO","msg":"Connected to database...."}
+{"time":"2026-12-08T15:14:25.249715164Z","level":"INFO","msg":"Server listing on :8080"}
+{"time":"2026-12-08T15:14:33.126147141Z","level":"ERROR","msg":"Unable to ping database: failed to connect to `user=postgres database=app_db`: hostname resolving error: lookup db.ferron-cms.solon.local on 127.0.0.11:53: no such host"}
+{"time":"2026-12-08T15:14:33.128522605Z","level":"INFO","msg":"Connected to database...."}
+{"time":"2026-12-08T15:14:33.12906866Z","level":"INFO","msg":"Server listing on :8080"}
+{"time":"2026-12-08T15:14:57.486258452Z","level":"ERROR","msg":"Unable to ping database: failed to connect to `user=postgres database=app_db`: hostname resolving error: lookup db.ferron-cms.solon.local on 127.0.0.11:53: no such host"}
+{"time":"2026-12-08T15:15:03.949482393Z","level":"ERROR","msg":"Unable to ping database: failed to connect to `user=postgres database=app_db`: hostname resolving error: lookup db.ferron-cms.solon.local on 127.0.0.11:53: no such host"}
+{"time":"2026-12-08T15:15:14.402237104Z","level":"ERROR","msg":"Unable to ping database: failed to connect to `user=postgres database=app_db`: hostname resolving error: lookup db.ferron-cms.solon.local on 127.0.0.11:53: no such host"}
+{"time":"2026-12-08T15:15:35.015804019Z","level":"ERROR","msg":"Unable to ping database: failed to connect to `user=postgres database=app_db`:\n\t127.0.0.1:5432 (localhost): dial error: dial tcp 127.0.0.1:5432: connect: connection refused\n\t[::1]:5432 (localhost): dial error: dial tcp [::1]:5432: connect: connection refused"}
+{"time":"2026-12-08T15:16:17.870057605Z","level":"ERROR","msg":"Unable to ping database: failed to connect to `user=postgres database=app_db`:\n\t127.0.0.1:5432 (localhost): dial error: dial tcp 127.0.0.1:5432: connect: connection refused\n\t[::1]:5432 (localhost): dial error: dial tcp [::1]:5432: connect: connection refused"}
+{"time":"2026-12-08T15:16:25.256322833Z","level":"ERROR","msg":"Unable to ping database: failed to connect to `user=postgres database=app_db`:\n\t127.0.0.1:5432 (localhost): dial error: dial tcp 127.0.0.1:5432: connect: connection refused\n\t[::1]:5432 (localhost): dial error: dial tcp [::1]:5432: connect: connection refused"}
+{"time":"2026-12-08T15:16:33.56512542Z","level":"ERROR","msg":"Unable to ping database: failed to connect to `user=postgres database=app_db`:\n\t127.0.0.1:5432 (localhost): dial error: dial tcp 127.0.0.1:5432: connect: connection refused\n\t[::1]:5432 (localhost): dial error: dial tcp [::1]:5432: connect: connection refused"}
+{"time":"2026-12-08T15:17:30.381228666Z","level":"ERROR","msg":"Unable to ping database: failed to connect to `user=postgres database=app_db`:\n\t127.0.0.1:5432 (localhost): dial error: dial tcp 127.0.0.1:5432: connect: connection refused\n\t[::1]:5432 (localhost): dial error: dial tcp [::1]:5432: connect: connection refused"}
+{"time":"2026-12-08T15:17:50.013946651Z","level":"ERROR","msg":"Unable to ping database: failed to connect to `user=postgres database=app_db`:\n\t127.0.0.1:5432 (localhost): dial error: dial tcp 127.0.0.1:5432: connect: connection refused\n\t[::1]:5432 (localhost): dial error: dial tcp [::1]:5432: connect: connection refused"}
+{"time":"2026-12-08T15:18:49.914210758Z","level":"ERROR","msg":"Unable to ping database: failed to connect to `user=postgres database=app_db`:\n\t127.0.0.1:5432 (localhost): dial error: dial tcp 127.0.0.1:5432: connect: connection refused\n\t[::1]:5432 (localhost): dial error: dial tcp [::1]:5432: connect: connection refused"}
+{"time":"2026-12-08T15:19:08.047207895Z","level":"ERROR","msg":"Unable to ping database: failed to connect to `user=postgres database=app_db`:\n\t127.0.0.1:5432 (localhost): dial error: dial tcp 127.0.0.1:5432: connect: connection refused\n\t[::1]:5432 (localhost): dial error: dial tcp [::1]:5432: connect: connection refused"}
+{"time":"2026-12-08T15:19:14.0724054Z","level":"ERROR","msg":"Unable to ping database: failed to connect to `user=postgres database=app_db`:\n\t127.0.0.1:5432 (localhost): dial error: dial tcp 127.0.0.1:5432: connect: connection refused\n\t[::1]:5432 (localhost): dial error: dial tcp [::1]:5432: connect: connection refused"}
+{"time":"2026-12-08T15:19:29.667792925Z","level":"ERROR","msg":"Unable to ping database: failed to connect to `user=postgres database=app_db`:\n\t127.0.0.1:5432 (localhost): dial error: dial tcp 127.0.0.1:5432: connect: connection refused\n\t[::1]:5432 (localhost): dial error: dial tcp [::1]:5432: connect: connection refused"}
+{"time":"2026-12-08T15:20:55.966785117Z","level":"ERROR","msg":"Unable to ping database: failed to connect to `user=postgres database=app_db`:\n\t127.0.0.1:5432 (localhost): dial error: dial tcp 127.0.0.1:5432: connect: connection refused\n\t[::1]:5432 (localhost): dial error: dial tcp [::1]:5432: connect: connection refused"}
+{"time":"2026-12-08T15:21:14.034828365Z","level":"INFO","msg":"Connected to database...."}
+{"time":"2026-12-08T15:21:14.037086032Z","level":"INFO","msg":"Server listing on :8080"}
+{"time":"2026-12-08T15:28:49.161656298Z","level":"INFO","msg":"Connected to database...."}
+{"time":"2026-12-08T15:28:49.16452835Z","level":"INFO","msg":"Server listing on :8080"}
